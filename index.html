@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guia de Multimeios · E. M. Dioneta Batista de Freitas</title>
+<meta name="claude:search" content="Guia de passagem de função para o Técnico de Multimeios Didáticos. Tem trilha de primeiros passos com checklist e uma área de consulta com busca sobre processos, problemas comuns, equipamentos e contatos.">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Guia do Técnico de Multimeios Didáticos</h1>
+<p class="soft">Escola Municipal Dioneta Batista de Freitas. Tudo o que você precisa para assumir a função.</p>
+<nav>
+<button id="b1" aria-pressed="true">Estou começando</button>
+<button id="b2" aria-pressed="false">Quero consultar</button>
+</nav>
+
+<section id="trilha">
+<p>Siga as etapas na ordem e marque o que já fez.</p>
+<progress id="pg" value="0" max="1" aria-label="Progresso"></progress>
+<p class="soft" id="pt"></p>
+<div id="steps"></div>
+</section>
+
+<section id="consulta" hidden>
+<input type="search" id="q" placeholder="Buscar: projetor, internet, impressora…" aria-label="Buscar no guia">
+<div id="ref"></div>
+<p id="none" hidden>Nada encontrado. Tente outra palavra, como “som” ou “senha”.</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
